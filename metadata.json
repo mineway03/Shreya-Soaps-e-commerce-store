@@ -1,0 +1,6 @@
+{
+  "name": "Shreya Soaps",
+  "description": "Handcrafted artisanal botanical cold-process soaps, gift boxes, and tracked doorstep delivery by Shreya Soaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
